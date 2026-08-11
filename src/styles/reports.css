@@ -1,0 +1,290 @@
+/* =========================
+   REPORTS CONTAINER
+========================= */
+
+.reports-container {
+  padding: 30px;
+}
+
+
+/* =========================
+   REPORT HEADER
+========================= */
+
+.reports-header {
+  margin-bottom: 30px;
+}
+
+
+.reports-header h2 {
+  color: #071952;
+
+  font-size: 26px;
+
+  margin: 0 0 6px 0;
+
+  font-weight: 700;
+}
+
+
+.reports-header p {
+  color: #777;
+
+  font-size: 14px;
+
+  margin: 0 0 20px 0;
+}
+
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.report-search {
+  width: 100%;
+
+  height: 46px;
+
+  padding: 0 18px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+  color: #333;
+
+  outline: none;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  transition: 0.3s;
+}
+
+
+.report-search:hover {
+  border-color: #c9a227;
+}
+
+
+.report-search:focus {
+  border-color: #071952;
+
+  box-shadow:
+    0 0 0 3px rgba(7, 25, 82, 0.08);
+}
+
+
+.report-search::placeholder {
+  color: #999;
+}
+
+
+/* =========================
+   REPORT SECTIONS
+========================= */
+
+.report-section {
+  background: white;
+
+  border-radius: 15px;
+
+  padding: 25px;
+
+  margin-bottom: 25px;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.07);
+}
+
+
+.report-section h2 {
+  color: #071952;
+
+  font-size: 20px;
+
+  margin: 0 0 20px;
+}
+
+
+/* =========================
+   TABLE CONTAINER
+========================= */
+
+.report-table-container {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+
+/* =========================
+   REPORT TABLE
+========================= */
+
+.report-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+
+.report-table th {
+  background: #071952;
+
+  color: white;
+
+  padding: 13px;
+
+  text-align: left;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+.report-table td {
+  padding: 13px;
+
+  border-bottom: 1px solid #eee;
+
+  color: #444;
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   TABLE HOVER
+========================= */
+
+.report-table tbody tr {
+  transition: 0.2s;
+}
+
+
+.report-table tbody tr:hover {
+  background: #faf7ed;
+}
+
+
+/* =========================
+   EMPTY TABLE
+========================= */
+
+.report-table td[colspan] {
+  text-align: center;
+
+  color: #777;
+
+  padding: 25px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+  .reports-container {
+    padding: 20px;
+  }
+
+
+  .reports-header h2 {
+    font-size: 22px;
+  }
+
+
+  .report-search {
+    height: 44px;
+  }
+
+
+  .report-section {
+    padding: 18px;
+  }
+
+}
+/* =========================
+   REPORT FILTERS
+========================= */
+
+.report-filters {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.report-filters button {
+  background: white;
+  color: #071952;
+
+  border: 1px solid #ddd;
+
+  padding: 9px 18px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.report-filters button:hover {
+  background: #d4af37;
+  color: #071952;
+  border-color: #d4af37;
+}
+
+.report-filters button.active {
+  background: #071952;
+  color: white;
+  border-color: #071952;
+}
+/* =========================
+   STATUS BADGES
+========================= */
+
+.status-issued,
+.status-overdue,
+.status-returned {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* Issued */
+
+.status-issued {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+
+/* Overdue */
+
+.status-overdue {
+  background: #ffebee;
+  color: #c62828;
+}
+
+
+/* Returned */
+
+.status-returned {
+  background: #e3f2fd;
+  color: #1565c0;
+}

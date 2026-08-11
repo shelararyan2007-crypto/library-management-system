@@ -1,0 +1,307 @@
+/* Dashboard Layout */
+
+.dashboard-container{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#071952;
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:25px 15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:40px;
+    font-size:28px;
+    font-weight:700;
+}
+.sidebar ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+.sidebar li{
+    margin-bottom:16px;
+}
+
+.sidebar li a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:14px 18px;
+    border-radius:12px;
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.sidebar li a:hover{
+    background:#d4af37;
+    color:#071952;
+}
+.sidebar .active a{
+    background:#d4af37;
+    color:#071952;
+    font-weight:700;
+    box-shadow:0 5px 15px rgba(212,175,55,.35);
+}
+
+.sidebar li svg{
+    font-size:22px;
+    min-width:24px;
+}
+
+/* Main Content */
+
+.main-content{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+    background:#f8fafc;
+    min-height:100vh;
+}
+
+/* Top Bar */
+.top-bar{
+    background:white;
+    padding:20px 30px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    margin-bottom:30px;
+}
+
+.top-bar h1{
+    margin:0;
+    color:#071952;
+    font-size:30px;
+    font-weight:700;
+    text-align:left;
+}
+
+.logout {
+    background: #071952;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    width: auto;
+    transition: 0.3s ease;
+}
+
+.logout:hover {
+    background: #d4af37;
+    color: #071952;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(212, 175, 55, 0.30);
+}
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:35px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:30px 20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    border-top:5px solid #d4af37;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card-icon{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#071952;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.card h1{
+    color:#071952;
+    font-size:42px;
+    font-weight:700;
+    margin-top:8px;
+}
+/* Responsive */
+
+@media(max-width:900px){
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+.main-content{
+    margin-left:0;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+}
+.sidebar-logo{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar-logo h2{
+    color:white;
+    margin:0;
+    font-size:28px;
+}
+
+.sidebar-logo p{
+    color:#d4af37;
+    margin-top:5px;
+    font-size:14px;
+    letter-spacing:1px;
+}
+/* =========================
+   TOPBAR RIGHT
+========================= */
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+
+/* =========================
+   ADMIN PROFILE
+========================= */
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    background: #071952;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+}
+
+
+.admin-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+
+.admin-text span {
+    color: #777;
+    font-size: 12px;
+}
+
+
+.admin-text strong {
+    color: #071952;
+    font-size: 15px;
+}
+
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+
+.logout {
+    background: #071952;
+    color: white;
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    width: auto;
+
+    transition: 0.3s ease;
+}
+
+
+.logout:hover {
+    background: #d4af37;
+    color: #071952;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 6px 15px rgba(212, 175, 55, 0.30);
+}
+.profile-icon {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    background: #071952;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.profile-icon:hover {
+    background: #d4af37;
+    color: #071952;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 15px rgba(212, 175, 55, 0.30);
+}

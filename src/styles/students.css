@@ -1,0 +1,197 @@
+.students-container {
+  padding: 30px;
+}
+
+/* Header */
+.students-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.students-header h2 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+/* Add Student Button */
+
+.add-student-btn {
+  background: #0b1f3a !important;
+
+  color: white !important;
+
+  border: none !important;
+
+  padding: 10px 16px !important;
+
+  width: auto !important;
+  min-width: 0 !important;
+
+  border-radius: 6px !important;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Hover */
+
+.add-student-btn:hover {
+  background: #c9a227 !important;
+
+  color: white !important;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Click */
+
+.add-student-btn:active {
+  transform: translateY(0);
+}
+
+
+/* Popup Open */
+
+.add-student-btn.active {
+  background: #c9a227 !important;
+
+  color: white !important;
+}
+/* Search */
+
+.students-container .search-box {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+  outline: none;
+}
+
+.students-container .search-box:focus {
+  border-color: #0b1f3a;
+}
+
+/* Table */
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.student-table th {
+  background-color: #0b1f3a;
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.student-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.student-table tbody tr:hover {
+  background-color: #f7f9fc;
+}
+
+/* Action Buttons */
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-btn {
+  background-color: #e8f1ff;
+  color: #0b1f3a;
+}
+
+.delete-btn {
+  background-color: #ffe8e8;
+  color: #c62828;
+}
+
+.edit-btn:hover {
+  background-color: #d5e5ff;
+}
+
+.delete-btn:hover {
+  background-color: #ffd5d5;
+}
+.add-student-btn {
+  background: #0b1f3a !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 10px 16px !important;
+  width: auto !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease !important;
+}
+
+/* MOUSE HOVER */
+
+.students-container .students-header .add-student-btn:hover {
+  background: #c9a227 !important;
+  color: #ffffff !important;
+
+  transform: translateY(-2px) !important;
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* BUTTON PRESS */
+
+.students-container .students-header .add-student-btn:active {
+  transform: translateY(0) !important;
+}
+
+/* POPUP OPEN */
+
+.students-container .students-header .add-student-btn.active {
+  background: #c9a227 !important;
+  color: #ffffff !important;
+}

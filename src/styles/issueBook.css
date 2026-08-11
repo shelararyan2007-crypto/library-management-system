@@ -1,0 +1,300 @@
+.issue-book-container {
+  padding: 25px;
+}
+
+
+/* Header */
+
+.issue-book-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.issue-book-header h2 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+/* Main Card */
+
+.issue-book-card {
+  width: 100%;
+
+  max-width: 700px;
+
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  box-sizing: border-box;
+}
+
+
+/* Card Heading */
+
+.issue-book-card h3 {
+  margin-top: 0;
+
+  margin-bottom: 25px;
+
+  color: #0b1f3a;
+
+  font-size: 18px;
+}
+
+
+/* Form */
+
+.issue-book-form {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+}
+
+
+/* Form Group */
+
+.form-group {
+  display: flex;
+
+  flex-direction: column;
+}
+
+
+/* Labels */
+
+.form-group label {
+  margin-bottom: 7px;
+
+  color: #333;
+
+  font-size: 14px;
+
+  font-weight: 500;
+}
+
+
+/* Inputs */
+
+.form-group input {
+  width: 100%;
+
+  padding: 11px 12px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 6px;
+
+  box-sizing: border-box;
+
+  outline: none;
+
+  font-size: 14px;
+
+  transition: border-color 0.2s ease;
+}
+
+
+/* Input Focus */
+
+.form-group input:focus {
+  border-color: #0b1f3a;
+}
+
+
+/* Button Container */
+
+.issue-book-button-container {
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 30px;
+}
+
+
+/* Issue Book Button */
+
+.issue-book-btn {
+  background: #0b1f3a;
+
+  color: white;
+
+  border: none;
+
+  padding: 11px 25px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Hover */
+
+.issue-book-btn:hover {
+  background: #c9a227;
+
+  color: white;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Click */
+
+.issue-book-btn:active {
+  transform: translateY(0);
+}
+
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+  .issue-book-form {
+    grid-template-columns: 1fr;
+  }
+
+  .issue-book-card {
+    max-width: 100%;
+  }
+
+}
+.issued-books-section {
+  margin-top: 30px;
+}
+
+.issued-books-section h2 {
+  color: #0b1f3a;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+.form-group select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.form-group select:focus {
+  border-color: #0b1f3a;
+}
+.search-results {
+  position: absolute;
+
+  top: 100%;
+
+  left: 0;
+
+  width: 100%;
+
+  background: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 6px;
+
+  margin-top: 4px;
+
+  max-height: 180px;
+
+  overflow-y: auto;
+
+  z-index: 100;
+  
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+.search-result-item {
+  padding: 10px 12px;
+
+  cursor: pointer;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  border-bottom: 1px solid #eee;
+
+  transition: background-color 0.2s ease;
+}
+
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+
+.search-result-item:hover {
+  background-color: #c9a227;
+
+  color: white;
+}
+
+
+.search-result-item strong {
+  font-weight: 500;
+}
+
+
+.search-result-item span {
+  font-size: 12px;
+}
+
+
+.no-results {
+  padding: 12px;
+
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+}
+
+
+/* Required for search dropdown positioning */
+
+.form-group {
+  position: relative;
+}

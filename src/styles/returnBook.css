@@ -1,0 +1,311 @@
+/* =========================
+   RETURN BOOK CONTAINER
+========================= */
+
+.return-book-container {
+  padding: 30px;
+}
+
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.return-book-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.return-book-header h2 {
+  margin: 0;
+  color: #0b1f3a;
+  font-size: 24px;
+}
+
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.return-search-container {
+  margin-bottom: 25px;
+}
+
+.return-search-container input {
+  width: 100%;
+  max-width: 500px;
+
+  padding: 12px 15px;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  box-sizing: border-box;
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.return-search-container input:focus {
+  border-color: #0b1f3a;
+}
+
+
+/* =========================
+   ISSUED BOOKS SECTION
+========================= */
+
+.return-books-section {
+  margin-top: 20px;
+}
+
+.return-books-section h2 {
+  color: #0b1f3a;
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+
+/* =========================
+   RETURN BUTTON
+========================= */
+
+.return-btn {
+  background-color: #0b1f3a;
+  color: white;
+
+  border: none;
+
+  padding: 9px 15px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  transition: background-color 0.2s ease;
+}
+
+
+/* Mouse over = GOLD */
+
+.return-btn:hover {
+  background-color: #c9a227;
+}
+
+
+/* =========================
+   EMPTY TABLE MESSAGE
+========================= */
+
+.no-data {
+  text-align: center;
+
+  padding: 25px;
+
+  color: #777;
+}
+
+
+/* ==================================================
+   RETURN CONFIRMATION POPUP
+   SAME DESIGN AS STUDENT / BOOK DELETE POPUP
+================================================== */
+
+
+/* Overlay */
+
+.modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 1000;
+}
+
+
+/* Popup */
+
+.delete-modal {
+  width: 380px;
+
+  background: #fff;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  text-align: center;
+
+  animation: popup 0.25s ease;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Popup animation */
+
+@keyframes popup {
+
+  from {
+
+    transform: scale(0.9);
+
+    opacity: 0;
+
+  }
+
+  to {
+
+    transform: scale(1);
+
+    opacity: 1;
+
+  }
+
+}
+
+
+/* Popup heading */
+
+.delete-modal h2 {
+
+  color: #0b1f4d;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* Popup message */
+
+.delete-modal p {
+
+  color: #555;
+
+  margin-bottom: 25px;
+
+}
+
+
+/* =========================
+   POPUP BUTTON CONTAINER
+========================= */
+
+.delete-buttons {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+
+/* =========================
+   POPUP BUTTONS
+========================= */
+
+.delete-buttons button {
+
+  width: 110px !important;
+
+  height: 42px;
+
+  flex: 0 0 110px;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+/* =========================
+   CANCEL BUTTON - LEFT
+========================= */
+
+.student-delete-cancel {
+
+  order: 1;
+
+  background-color: #eeeeee;
+
+  color: #333;
+}
+
+
+/* Cancel mouse over = GOLD */
+
+.student-delete-cancel:hover {
+
+  background-color: #c9a227;
+
+  color: white;
+}
+
+
+/* =========================
+   RETURN BOOK BUTTON - RIGHT
+========================= */
+
+.student-delete-confirm {
+
+  order: 2;
+
+  background-color: #0b1f3a;
+
+  color: white;
+}
+
+
+/* Return mouse over = GOLD */
+
+.student-delete-confirm:hover {
+
+  background-color: #c9a227;
+
+  color: white;
+}
+/* =========================
+   DUE STATUS
+========================= */
+
+.on-time-status {
+  color: #198754;
+  font-weight: 600;
+}
+
+.due-today-status {
+  color: #c9a227;
+  font-weight: 600;
+}
+
+.overdue-status {
+  color: #d32f2f;
+  font-weight: 600;
+}
